@@ -4,6 +4,7 @@
 using namespace std;
 
 int maxWindowSum(const vector<int>& a, int k) {
+    if (k <= 0 || k > (int)a.size()) return 0;
     int sum = 0;
     for (int i = 0; i < k; ++i) sum += a[i];
     int best = sum;
