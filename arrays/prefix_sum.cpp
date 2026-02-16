@@ -9,5 +9,6 @@ int main() {
 
     auto rangeSum = [&](int l, int r) { return pref[r + 1] - pref[l]; };
     cout << "sum[1..4] = " << rangeSum(1, 4) << "\n";
+    cout << "sum[0..5] = " << rangeSum(0, 5) << "\n";
     return 0;
 }
