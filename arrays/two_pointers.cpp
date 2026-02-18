@@ -13,6 +13,17 @@ int maxArea(const vector<int>& h) {
     return best;
 }
 
+bool hasPairSum(const vector<int>& sorted, int target) {
+    int l = 0, r = (int)sorted.size() - 1;
+    while (l < r) {
+        int s = sorted[l] + sorted[r];
+        if (s == target) return true;
+        if (s < target) ++l;
+        else --r;
+    }
+    return false;
+}
+
 int main() {
     vector<int> h = {1, 8, 6, 2, 5, 4, 8, 3, 7};
     cout << maxArea(h) << "\n";
