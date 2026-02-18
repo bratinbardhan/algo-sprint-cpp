@@ -2,9 +2,10 @@
 #include <vector>
 using namespace std;
 
-int mergeCount(vector<int>& a, int l, int m, int r) {
+long long mergeCount(vector<int>& a, int l, int m, int r) {
     vector<int> tmp;
-    int i = l, j = m + 1, inv = 0;
+    int i = l, j = m + 1;
+    long long inv = 0;
     while (i <= m && j <= r) {
         if (a[i] <= a[j]) tmp.push_back(a[i++]);
         else {
@@ -18,7 +19,7 @@ int mergeCount(vector<int>& a, int l, int m, int r) {
     return inv;
 }
 
-int sortCount(vector<int>& a, int l, int r) {
+long long sortCount(vector<int>& a, int l, int r) {
     if (l >= r) return 0;
     int m = l + (r - l) / 2;
     return sortCount(a, l, m) + sortCount(a, m + 1, r) + mergeCount(a, l, m, r);
