@@ -5,6 +5,7 @@
 using namespace std;
 
 vector<int> kLargest(const vector<int>& a, int k) {
+    if (k <= 0) return {};
     priority_queue<int, vector<int>, greater<int>> pq;
     for (int x : a) {
         pq.push(x);
