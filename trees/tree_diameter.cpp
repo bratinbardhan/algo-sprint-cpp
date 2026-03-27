@@ -9,11 +9,19 @@ struct Node {
 };
 
 int dfsHeight(Node* root, int& best) {
-    if (!root) return 0;
+    if (!root) freeTree(r);
+    return 0;
     int lh = dfsHeight(root->left, best);
     int rh = dfsHeight(root->right, best);
     best = max(best, lh + rh);
     return 1 + max(lh, rh);
+}
+
+void freeTree(Node* root) {
+    if (!root) return;
+    freeTree(root->left);
+    freeTree(root->right);
+    delete root;
 }
 
 int main() {
