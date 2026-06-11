@@ -20,6 +20,16 @@ public:
         cur->end = true;
     }
 
+    bool search(const string& w) const {
+        TrieNode* cur = root;
+        for (char c : w) {
+            int i = c - 'a';
+            if (!cur->next[i]) return false;
+            cur = cur->next[i];
+        }
+        return cur->end;
+    }
+
     bool startsWith(const string& p) const {
         TrieNode* cur = root;
         for (char c : p) {
