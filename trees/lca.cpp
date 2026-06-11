@@ -23,5 +23,7 @@ int main() {
     r->left->right = new Node(2);
     Node* ans = lca(r, 6, 2);
     if (ans) cout << "LCA: " << ans->val << "\n";
+    Node* ans2 = lca(r, 6, 1);
+    if (ans2) cout << "LCA2: " << ans2->val << "\n";
     return 0;
 }
