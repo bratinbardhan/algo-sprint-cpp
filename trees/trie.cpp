@@ -46,5 +46,6 @@ int main() {
     t.insert("graph");
     t.insert("greedy");
     cout << t.startsWith("gr") << "\n";
+    cout << t.search("graph") << " " << t.search("gra") << "\n";
     return 0;
 }
