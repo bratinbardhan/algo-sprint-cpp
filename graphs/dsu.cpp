@@ -16,6 +16,8 @@ struct DSU {
         return parent[x] = find(parent[x]);
     }
 
+    bool sameSet(int a, int b) { return find(a) == find(b); }
+
     bool unite(int a, int b) {
         a = find(a);
         b = find(b);
