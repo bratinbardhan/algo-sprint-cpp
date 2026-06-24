@@ -22,8 +22,8 @@ vector<int> bfsDist(int n, const vector<vector<int>>& adj, int src) {
 }
 
 int main() {
-    vector<vector<int>> adj = {{1, 2}, {0, 3}, {0, 3}, {1, 2, 4}, {3}};
-    for (int d : bfsDist(5, adj, 0)) cout << d << " ";
+    vector<vector<int>> adj = {{1, 2}, {0, 3}, {0, 3}, {1, 2, 4}, {3}, {}};
+    for (int d : bfsDist(6, adj, 0)) cout << d << " ";
     cout << "\n";
     return 0;
 }
