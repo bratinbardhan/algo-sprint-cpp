@@ -5,10 +5,10 @@
 #include <vector>
 using namespace std;
 
-vector<int> dijkstra(int n, const vector<vector<pair<int, int>>>& adj, int src) {
-    const int INF = numeric_limits<int>::max();
-    vector<int> dist(n, INF);
-    priority_queue<pair<int, int>, vector<pair<int, int>>, greater<>> pq;
+vector<long long> dijkstra(int n, const vector<vector<pair<int, int>>>& adj, int src) {
+    const long long INF = numeric_limits<long long>::max() / 4;
+    vector<long long> dist(n, INF);
+    priority_queue<pair<long long, int>, vector<pair<long long, int>>, greater<>> pq;
     dist[src] = 0;
     pq.push({0, src});
 
@@ -31,7 +31,7 @@ int main() {
     adj[0] = {{1, 4}, {2, 1}};
     adj[2] = {{1, 2}, {3, 5}};
     adj[1] = {{3, 1}};
-    for (int d : dijkstra(4, adj, 0)) cout << d << " ";
+    for (long long d : dijkstra(4, adj, 0)) cout << d << " ";
     cout << "\n";
     return 0;
 }
