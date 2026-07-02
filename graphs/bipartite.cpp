@@ -30,5 +30,7 @@ bool isBipartite(const vector<vector<int>>& adj) {
 int main() {
     vector<vector<int>> g = {{1, 3}, {0, 2}, {1, 3}, {0, 2}};
     cout << (isBipartite(g) ? "bipartite" : "not bipartite") << "\n";
+    vector<vector<int>> odd = {{1, 2}, {0, 2}, {0, 1}};
+    cout << (isBipartite(odd) ? "bipartite" : "not bipartite") << "\n";
     return 0;
 }
