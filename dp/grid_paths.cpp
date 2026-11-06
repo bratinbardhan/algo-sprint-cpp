@@ -3,6 +3,7 @@
 using namespace std;
 
 int uniquePaths(const vector<vector<int>>& grid) {
+    if (grid.empty() || grid[0].empty()) return 0;
     int m = (int)grid.size(), n = (int)grid[0].size();
     vector<int> dp(n, 0);
     dp[0] = (grid[0][0] == 0) ? 1 : 0;
