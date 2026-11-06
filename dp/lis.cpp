@@ -15,5 +15,6 @@ int lengthOfLIS(const vector<int>& nums) {
 
 int main() {
     cout << lengthOfLIS({10, 9, 2, 5, 3, 7, 101, 18}) << "\n";
+    cout << lengthOfLIS({7, 7, 7, 7}) << "\n";
     return 0;
 }
